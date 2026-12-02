@@ -42,7 +42,6 @@ Soy desarrollador Full-Stack apasionado por construir aplicaciones con impacto r
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
 | 🏥 **SaludAI** | Plataforma de salud con inteligencia artificial | TypeScript, Angular |
-| 🃏 **sin-filtro** | Juego de cartas de preguntas sociales | Java, Angular, Spring Boot, PostgreSQL |
 | 🌐 **Portafolio** | Mi portafolio personal como desarrollador | HTML, CSS |
 | 🌡️ **UrbanHeatAlert** | Sistema de alertas de calor urbano | Java |
 
